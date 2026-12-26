@@ -1,0 +1,307 @@
+
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f3ed;
+    color: #222;
+}
+
+/* NAVIGATION */
+header {
+    background: #180b0b;
+    padding: 20px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #d4af37;
+}
+
+/* HOME SECTION */
+.hero {
+    min-height: 550px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55),
+                        rgba(0,0,0,0.55)),
+        url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1600")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero-content {
+    color: white;
+    max-width: 700px;
+}
+
+.hero h2 {
+    font-size: 50px;
+    color: #e4bd55;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b22222;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #d4af37;
+    color: black;
+}
+
+/* MENU SECTION */
+.menu-section {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 35px;
+    color: #7b1717;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    margin-bottom: 35px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    padding-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.menu-card h3 {
+    margin: 15px;
+    color: #7b1717;
+}
+
+.menu-card p {
+    margin: 10px;
+}
+
+.menu-card h4 {
+    color: #b22222;
+    margin: 15px;
+    font-size: 20px;
+}
+
+button {
+    background: #8b1717;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #d4af37;
+    color: black;
+}
+
+/* CART SECTION */
+.cart-section {
+    background: #eee2d5;
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.cart-section h2 {
+    color: #7b1717;
+    margin-bottom: 20px;
+}
+
+#cart-items {
+    margin: 20px 0;
+    line-height: 2;
+}
+
+#total {
+    margin: 20px;
+    color: #8b1717;
+}
+
+.checkout-btn {
+    background: #d4af37;
+    color: black;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 70px 7%;
+}
+
+.about-image,
+.about-text {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.about-text h2 {
+    color: #7b1717;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    padding: 60px 7%;
+    text-align: center;
+    background: #eee2d5;
+}
+
+.contact-section h2 {
+    color: #7b1717;
+    margin-bottom: 25px;
+}
+
+.contact-section form {
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact-section input,
+.contact-section textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-section textarea {
+    height: 120px;
+}
+
+/* FOOTER */
+footer {
+    background: #180b0b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 500px) {
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+}
